@@ -1,0 +1,17 @@
+fastmcp
+pandas
+numpy
+statsmodels
+
+
+SELECT 
+    user_id,
+    first_name,
+    last_name,
+    email,
+    phone_number,
+    created_at,
+    status
+FROM users
+WHERE status = 'active'
+ORDER BY created_at DESC;
